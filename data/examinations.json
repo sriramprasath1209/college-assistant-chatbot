@@ -1,0 +1,113 @@
+{
+  "category": "examinations",
+  "category_name": "Examinations and Results",
+  "description": "Exam timetables, hall tickets, internal assessments, results portal, revaluation, and arrear exams.",
+  "icon": "clipboard-check",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "exam_schedule",
+      "subtopic": "Exam Schedule",
+      "keywords": ["exam", "exams", "examination", "timetable", "schedule", "begin", "dates", "semester"],
+      "patterns": [
+        "when will semester examinations begin",
+        "where can i find the exam timetable",
+        "examination schedule",
+        "when are the exams",
+        "exam dates and timetable"
+      ],
+      "response": "Official semester examination timetables are released by the Office of the Controller of Examinations on the Examination Portal and departmental notice boards prior to the assessment window. Please check the portal for verified dates.",
+      "suggestions": [
+        "How can I download my hall ticket?",
+        "How are internal marks calculated?",
+        "What is the attendance requirement?"
+      ]
+    },
+    {
+      "intent": "hall_ticket",
+      "subtopic": "Hall Ticket",
+      "keywords": ["hall", "ticket", "admit", "card", "download", "released", "exam"],
+      "patterns": [
+        "how can i download my hall ticket",
+        "when will hall tickets be released",
+        "where do i get my exam admit card",
+        "hall ticket rules and download"
+      ],
+      "response": "Hall tickets (admit cards) are made available for download through the Examination Portal shortly before semester examinations begin, subject to attendance and fee-clearance requirements.",
+      "suggestions": [
+        "What is the attendance requirement?",
+        "When will semester examinations begin?",
+        "Where can I check my examination results?"
+      ]
+    },
+    {
+      "intent": "internal_assessment",
+      "subtopic": "Internal Assessment",
+      "keywords": ["internal", "assessment", "marks", "cia", "tests", "assignments", "calculated"],
+      "patterns": [
+        "how are internal marks calculated",
+        "what is internal assessment",
+        "cia marks weightage",
+        "how does continuous internal evaluation work"
+      ],
+      "response": "Internal assessment evaluates periodic class tests, laboratory records, assignments, and seminar participation across the semester. Exact weightage ratios follow the official academic regulations for each programme.",
+      "suggestions": [
+        "Where can I check my examination results?",
+        "How many semesters are there in B.Tech?",
+        "Can I apply for revaluation?"
+      ]
+    },
+    {
+      "intent": "exam_results",
+      "subtopic": "Results",
+      "keywords": ["result", "results", "marks", "grades", "grade", "cgpa", "gpa", "score", "view"],
+      "patterns": [
+        "where can i check my examination results",
+        "how can i view my marks",
+        "semester result portal",
+        "when will exam results be published",
+        "how do i see my grades"
+      ],
+      "response": "Students can view published semester results and grade sheets by signing into the Examination Portal with their registration number and credentials. Official announcements are posted once results are declared.",
+      "suggestions": [
+        "Can I apply for revaluation?",
+        "How can I register for arrear exams?",
+        "How can I request a bonafide certificate?"
+      ]
+    },
+    {
+      "intent": "exam_revaluation",
+      "subtopic": "Revaluation",
+      "keywords": ["revaluation", "recheck", "rechecking", "retotaling", "answer", "script", "review"],
+      "patterns": [
+        "can i apply for revaluation",
+        "how does the revaluation process work",
+        "apply for answer script rechecking",
+        "revaluation procedure"
+      ],
+      "response": "Yes, students dissatisfied with a semester examination grade may apply for photocopy review or revaluation through the Examination Portal within the notified post-result application window, subject to official examination regulations.",
+      "suggestions": [
+        "Where can I check my examination results?",
+        "How can I register for arrear exams?",
+        "How can I contact student support?"
+      ]
+    },
+    {
+      "intent": "arrear_exams",
+      "subtopic": "Arrear Examinations",
+      "keywords": ["arrear", "arrears", "backlog", "supplementary", "reappear", "failed", "register"],
+      "patterns": [
+        "how can i register for arrear exams",
+        "when can i write arrear examinations",
+        "supplementary exam registration",
+        "backlog exam rules"
+      ],
+      "response": "Arrear (supplementary) examination registrations open alongside regular semester exam notifications on the Examination Portal. Eligible students must select pending courses and complete exam registration before the notified deadline.",
+      "suggestions": [
+        "When will semester examinations begin?",
+        "How can I download my hall ticket?",
+        "Can I apply for revaluation?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "category": "departments",
+  "category_name": "Departments and Courses",
+  "description": "Engineering departments, B.Tech specialisations, course duration, and postgraduate programmes.",
+  "icon": "layers",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "available_departments",
+      "subtopic": "Available Departments",
+      "keywords": ["departments", "branches", "courses", "streams", "offered", "engineering", "programmes", "programs", "available"],
+      "patterns": [
+        "what departments are available",
+        "which engineering departments are offered",
+        "list all departments",
+        "what courses does the college offer",
+        "available branches in aurelia",
+        "what programmes are offered"
+      ],
+      "response": "Aurelia Institute of Technology offers five core engineering departments: Computer Science Engineering (CSE), Information Technology (IT), Electronics and Communication Engineering (ECE), Mechanical Engineering (ME), and Civil Engineering (CE). You can ask about any specific department for details.",
+      "suggestions": [
+        "Tell me about the CSE department.",
+        "Tell me about Information Technology.",
+        "What is the duration of B.Tech?"
+      ]
+    },
+    {
+      "intent": "department_cse",
+      "subtopic": "Computer Science Engineering",
+      "keywords": ["cse", "computer", "science", "coding", "software", "programming", "ai", "algorithms"],
+      "patterns": [
+        "do you offer computer science engineering",
+        "tell me about the cse department",
+        "computer science department details",
+        "what is covered in cse",
+        "tell me about computer science"
+      ],
+      "response": "Computer Science Engineering (CSE) focuses on algorithms, data structures, operating systems, software engineering, database systems, computer networks, and artificial intelligence foundations.",
+      "suggestions": [
+        "Is Information Technology available?",
+        "What is the duration of B.Tech?",
+        "Does the college have computer laboratories?"
+      ]
+    },
+    {
+      "intent": "department_it",
+      "subtopic": "Information Technology",
+      "keywords": ["it", "information", "technology", "web", "networks", "cloud", "databases"],
+      "patterns": [
+        "is information technology available",
+        "what subjects are covered in it",
+        "tell me about the it department",
+        "tell me about information technology",
+        "tell me about it"
+      ],
+      "response": "The Information Technology (IT) programme covers software development, web technologies, networking, database management, cybersecurity fundamentals, and enterprise systems.",
+      "suggestions": [
+        "Tell me about the CSE department.",
+        "Do you offer postgraduate programmes?",
+        "How can I apply for admission?"
+      ]
+    },
+    {
+      "intent": "department_ece",
+      "subtopic": "Electronics and Communication Engineering",
+      "keywords": ["ece", "electronics", "communication", "embedded", "vlsi", "signal", "circuits"],
+      "patterns": [
+        "tell me about ece department",
+        "do you offer electronics and communication engineering",
+        "what is taught in ece",
+        "electronics and communication details"
+      ],
+      "response": "Electronics and Communication Engineering (ECE) focuses on analog and digital electronics, communication systems, microprocessors, embedded systems, VLSI design, and signal processing.",
+      "suggestions": [
+        "Tell me about Mechanical Engineering.",
+        "What laboratory facilities are available?",
+        "What is the duration of B.Tech?"
+      ]
+    },
+    {
+      "intent": "department_mechanical",
+      "subtopic": "Mechanical Engineering",
+      "keywords": ["mechanical", "mech", "thermodynamics", "manufacturing", "robotics", "cad", "machines"],
+      "patterns": [
+        "tell me about mechanical engineering",
+        "do you offer mechanical engineering",
+        "mechanical department details",
+        "what subjects are in mechanical"
+      ],
+      "response": "Mechanical Engineering covers engineering mechanics, thermodynamics, fluid mechanics, CAD/CAM design, manufacturing processes, and industrial automation.",
+      "suggestions": [
+        "Tell me about Civil Engineering.",
+        "What laboratory facilities are available?",
+        "Does the college provide placement training?"
+      ]
+    },
+    {
+      "intent": "department_civil",
+      "subtopic": "Civil Engineering",
+      "keywords": ["civil", "construction", "structural", "surveying", "geotechnical", "infrastructure"],
+      "patterns": [
+        "tell me about civil engineering",
+        "do you have civil engineering",
+        "civil department details",
+        "what is covered in civil engineering"
+      ],
+      "response": "Civil Engineering covers structural analysis, surveying, geotechnical engineering, transportation systems, environmental engineering, and sustainable construction practices.",
+      "suggestions": [
+        "What departments are available?",
+        "What is the duration of B.Tech?",
+        "Do you offer postgraduate programmes?"
+      ]
+    },
+    {
+      "intent": "course_duration",
+      "subtopic": "Course Duration",
+      "keywords": ["duration", "years", "long", "btech", "b.tech", "degree", "length", "time"],
+      "patterns": [
+        "what is the duration of b tech",
+        "how many years does the course take",
+        "duration of engineering degree",
+        "how long is the b tech programme",
+        "course length"
+      ],
+      "response": "The B.Tech undergraduate engineering programme spans 4 academic years divided into 8 semesters. Postgraduate M.Tech programmes typically span 2 academic years (4 semesters).",
+      "suggestions": [
+        "How many semesters are there in B.Tech?",
+        "Do you offer postgraduate programmes?",
+        "What are the eligibility requirements?"
+      ]
+    },
+    {
+      "intent": "postgraduate_courses",
+      "subtopic": "Postgraduate Courses",
+      "keywords": ["postgraduate", "pg", "masters", "mtech", "m.tech", "master", "graduate"],
+      "patterns": [
+        "do you offer postgraduate programmes",
+        "which masters programmes are available",
+        "are pg courses offered",
+        "do you have m tech courses",
+        "postgraduate degrees at aurelia"
+      ],
+      "response": "Yes, postgraduate (M.Tech) tracks are offered in Computer Science & Data Systems, Embedded & Communication Systems, and Structural Engineering, subject to departmental availability in the official academic prospectus.",
+      "suggestions": [
+        "What are the eligibility requirements?",
+        "What is the duration of B.Tech?",
+        "How can I apply for admission?"
+      ]
+    }
+  ]
+}

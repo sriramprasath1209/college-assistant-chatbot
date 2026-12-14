@@ -1,0 +1,119 @@
+{
+  "category": "admissions",
+  "category_name": "Admissions and Enrolment",
+  "description": "Application procedure, eligibility criteria, required documents, application tracking, and deadlines.",
+  "icon": "file-signature",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "admission_process",
+      "subtopic": "Admission Process",
+      "keywords": ["admission", "apply", "process", "join", "register", "enrol", "enroll", "procedure", "how"],
+      "patterns": [
+        "how can i apply for admission",
+        "what is the admission process",
+        "how do i join the college",
+        "where can i register for admission",
+        "can you explain the application procedure",
+        "admission steps",
+        "how to get admission in aurelia"
+      ],
+      "response": "Applicants submit an online registration through the institutional Admissions Portal, upload academic transcripts and supporting documents, complete programme selection, and attend verification/counselling as notified in the official admission guidelines.",
+      "suggestions": [
+        "What are the eligibility requirements?",
+        "What documents are required for admission?",
+        "What is the last date to apply?"
+      ]
+    },
+    {
+      "intent": "admission_eligibility",
+      "subtopic": "Eligibility",
+      "keywords": ["eligibility", "eligible", "qualify", "qualifications", "requirements", "criteria", "marks", "percentage"],
+      "patterns": [
+        "what are the eligibility requirements",
+        "who can apply for admission",
+        "what qualifications are required",
+        "what are the admission requirements",
+        "am i eligible for b tech",
+        "minimum qualification for admission"
+      ],
+      "response": "Admission requirements depend on the selected programme. For undergraduate engineering programmes, applicants typically need higher secondary (10+2) completion with core Science and Mathematics subjects; for postgraduate programmes, a relevant bachelor's degree is required. Please refer to the respective programme guidelines for exact criteria.",
+      "suggestions": [
+        "What documents are required for admission?",
+        "How can I apply for admission?",
+        "Do you offer postgraduate programmes?"
+      ]
+    },
+    {
+      "intent": "application_form",
+      "subtopic": "Application Form",
+      "keywords": ["form", "application", "portal", "register", "online", "download", "fill"],
+      "patterns": [
+        "where can i get the application form",
+        "how can i register",
+        "is the application form available online",
+        "where do i fill the admission form",
+        "application portal link"
+      ],
+      "response": "Prospective students access the application form online via the Aurelia Admissions Portal or request assistance from the Admissions Helpdesk during working hours (9:00 AM to 4:00 PM, Monday to Friday).",
+      "suggestions": [
+        "How can I check my admission status?",
+        "What documents are required for admission?",
+        "Is there an admission fee?"
+      ]
+    },
+    {
+      "intent": "required_documents",
+      "subtopic": "Required Documents",
+      "keywords": ["documents", "certificates", "submit", "upload", "marksheet", "transfer", "id", "proof"],
+      "patterns": [
+        "what documents are required for admission",
+        "which certificates should i submit",
+        "document checklist for admission",
+        "what papers are needed to join",
+        "documents needed for enrolment"
+      ],
+      "response": "Typical admission documents include: (1) Qualifying examination mark sheets, (2) Transfer and Conduct certificates, (3) Government-issued photo identification, (4) Passport-size photographs, and (5) Category or scholarship certificates if applicable. Always verify the exact checklist in the official admissions notification.",
+      "suggestions": [
+        "What is the last date to apply?",
+        "How can I check my admission status?",
+        "Are scholarships available?"
+      ]
+    },
+    {
+      "intent": "admission_status",
+      "subtopic": "Admission Status",
+      "keywords": ["status", "track", "application", "check", "update", "selected", "confirmation"],
+      "patterns": [
+        "how can i check my admission status",
+        "how do i track my application",
+        "where can i see my application status",
+        "is my admission confirmed"
+      ],
+      "response": "Applicants can track their application status by logging into the Admissions Portal with their registered application ID and date of birth, or by contacting the Admissions Office with their reference number.",
+      "suggestions": [
+        "What is the last date to apply?",
+        "How can I pay my college fees?",
+        "How can I contact the college?"
+      ]
+    },
+    {
+      "intent": "admission_deadline",
+      "subtopic": "Admission Deadline",
+      "keywords": ["deadline", "last", "date", "close", "closing", "when", "schedule", "due"],
+      "patterns": [
+        "what is the last date to apply",
+        "when does admission close",
+        "admission deadline",
+        "when is the final date for application",
+        "closing date for admissions"
+      ],
+      "response": "Official admission opening and closing dates are published on the Admissions Portal for each academic cycle. Because this is a sample model, specific real-world deadline dates are not hardcoded—please refer to official admission announcements.",
+      "suggestions": [
+        "How can I apply for admission?",
+        "What documents are required for admission?",
+        "What are the tuition fees?"
+      ]
+    }
+  ]
+}

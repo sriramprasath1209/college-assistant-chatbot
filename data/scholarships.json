@@ -1,0 +1,95 @@
+{
+  "category": "scholarships",
+  "category_name": "Scholarships and Financial Assistance",
+  "description": "Institutional merit scholarships, government aid schemes, eligibility criteria, and application steps.",
+  "icon": "award",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "scholarships_overview",
+      "subtopic": "Scholarships",
+      "keywords": ["scholarship", "scholarships", "financial", "aid", "assistance", "waiver", "concession"],
+      "patterns": [
+        "does the college provide scholarships",
+        "what scholarships are available",
+        "are there any financial aid programmes",
+        "scholarship options at aurelia",
+        "fee concession details"
+      ],
+      "response": "Aurelia Institute of Technology outlines scholarship pathways including academic merit waivers, need-based assistance, and facilitation for eligible government scholarship portals, subject to official institutional and government notifications.",
+      "suggestions": [
+        "Is there a scholarship for academic merit?",
+        "Can I apply for government scholarships?",
+        "How can I apply for a scholarship?"
+      ]
+    },
+    {
+      "intent": "merit_scholarships",
+      "subtopic": "Merit Scholarships",
+      "keywords": ["merit", "topper", "academic", "high", "score", "rank", "excellence"],
+      "patterns": [
+        "is there a scholarship for academic merit",
+        "can high scoring students receive scholarships",
+        "merit based scholarship details",
+        "scholarship for top rankers"
+      ],
+      "response": "Merit scholarships recognize top-performing entrants and semester rank-holders based on verified academic performance. Exact percentage thresholds and waiver tiers are published each year in the Scholarship Circular.",
+      "suggestions": [
+        "Who can apply for scholarships?",
+        "How can I apply for a scholarship?",
+        "What is the tuition fee?"
+      ]
+    },
+    {
+      "intent": "government_schemes",
+      "subtopic": "Government Schemes",
+      "keywords": ["government", "govt", "state", "central", "nsp", "scheme", "schemes", "public"],
+      "patterns": [
+        "can i apply for government scholarships",
+        "which government scholarship schemes are available",
+        "does the college support state or central scholarships",
+        "government financial aid"
+      ],
+      "response": "Eligible students may apply through recognized state and central government scholarship portals (such as national or state scholarship systems), with institutional verification handled by the Scholarship Cell. Always confirm scheme eligibility on official government portals.",
+      "suggestions": [
+        "Who can apply for scholarships?",
+        "Which documents are needed for a scholarship?",
+        "How can I contact student support?"
+      ]
+    },
+    {
+      "intent": "scholarship_eligibility",
+      "subtopic": "Scholarship Eligibility",
+      "keywords": ["eligible", "eligibility", "requirements", "criteria", "income", "attendance", "qualify"],
+      "patterns": [
+        "who can apply for scholarships",
+        "what are the scholarship requirements",
+        "scholarship eligibility criteria",
+        "who qualifies for financial aid"
+      ],
+      "response": "Scholarship eligibility depends on the specific scheme—typically considering academic standing, minimum attendance compliance, household income thresholds (for need-based aid), or statutory category criteria. Refer to the Scholarship Cell notice board for current criteria.",
+      "suggestions": [
+        "How can I apply for a scholarship?",
+        "What is the attendance requirement?",
+        "Can I apply for government scholarships?"
+      ]
+    },
+    {
+      "intent": "scholarship_application",
+      "subtopic": "Scholarship Application",
+      "keywords": ["apply", "application", "documents", "submit", "deadline", "cell", "form"],
+      "patterns": [
+        "how can i apply for a scholarship",
+        "which documents are needed for scholarship",
+        "where do i submit a scholarship form",
+        "scholarship application procedure"
+      ],
+      "response": "Students apply by submitting the scholarship form along with supporting academic mark sheets, income or category certificates, bonafide proof, and bank account details to the Student Scholarship Cell within the announced window.",
+      "suggestions": [
+        "How can I request a bonafide certificate?",
+        "Who can apply for scholarships?",
+        "How can I contact student support?"
+      ]
+    }
+  ]
+}

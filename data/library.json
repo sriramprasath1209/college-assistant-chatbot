@@ -1,0 +1,94 @@
+{
+  "category": "library",
+  "category_name": "Library Facilities",
+  "description": "Central library overview, working timings, catalogue search, book borrowing rules, and digital library.",
+  "icon": "library",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "library_availability",
+      "subtopic": "Library Availability",
+      "keywords": ["library", "books", "reading", "room", "journals", "reference", "facilities"],
+      "patterns": [
+        "does the college have a library",
+        "what facilities are available in the library",
+        "tell me about the central library",
+        "library facilities on campus"
+      ],
+      "response": "Yes! Aurelia Institute of Technology features a Central Library with engineering textbooks, reference volumes, print periodicals, quiet reading zones, and a digital resource section.",
+      "suggestions": [
+        "What are the library working hours?",
+        "How many books can I borrow?",
+        "Does the library provide digital resources?"
+      ]
+    },
+    {
+      "intent": "library_hours",
+      "subtopic": "Library Hours",
+      "keywords": ["library", "hours", "timing", "timings", "open", "close", "when"],
+      "patterns": [
+        "what are the library working hours",
+        "when does the library close",
+        "library opening time",
+        "when is the library open"
+      ],
+      "response": "Library Timings (sample model): The Central Library is open from 9:00 AM to 5:00 PM on working days. Extended hours during examination periods are notified separately by the Library Desk.",
+      "suggestions": [
+        "What are the college working hours?",
+        "How can I search for books?",
+        "How many books can I borrow?"
+      ]
+    },
+    {
+      "intent": "book_availability",
+      "subtopic": "Book Availability",
+      "keywords": ["search", "book", "books", "availability", "catalog", "catalogue", "opac", "find"],
+      "patterns": [
+        "how can i search for books",
+        "can i check book availability",
+        "library catalogue search",
+        "how do i know if a book is in the library"
+      ],
+      "response": "Students can search titles, authors, and real-time shelf availability using the Online Public Access Catalogue (OPAC) terminals inside the library or through the Student Portal's Library section.",
+      "suggestions": [
+        "How many books can I borrow?",
+        "Does the library provide digital resources?",
+        "What are the library working hours?"
+      ]
+    },
+    {
+      "intent": "book_borrowing",
+      "subtopic": "Borrowing",
+      "keywords": ["borrow", "borrowing", "issue", "return", "renew", "limit", "books", "policy", "many"],
+      "patterns": [
+        "how many books can i borrow",
+        "what is the book borrowing policy",
+        "how do i issue books from the library",
+        "library loan duration and rules"
+      ],
+      "response": "Students borrow books using their valid Student ID / Library Card at the circulation counter. Borrowing limits, loan durations, and overdue guidelines are governed by the Central Library Policy displayed at the issue desk.",
+      "suggestions": [
+        "How can I get my student ID card?",
+        "Does the library provide digital resources?",
+        "What are the library working hours?"
+      ]
+    },
+    {
+      "intent": "digital_library",
+      "subtopic": "Digital Library",
+      "keywords": ["digital", "ebook", "ebooks", "e-books", "online", "journals", "ieee", "resources"],
+      "patterns": [
+        "does the library provide digital resources",
+        "are e books available",
+        "digital library access",
+        "can i access online journals from campus"
+      ],
+      "response": "Yes, the Digital Library wing provides campus-network access to e-books, academic repositories, and online technical journals using student portal credentials.",
+      "suggestions": [
+        "Is Wi-Fi available on campus?",
+        "What are the library working hours?",
+        "Does the college have computer laboratories?"
+      ]
+    }
+  ]
+}

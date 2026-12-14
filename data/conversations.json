@@ -1,0 +1,102 @@
+{
+  "category": "conversations",
+  "category_name": "Conversational Intents",
+  "description": "Greetings, gratitude, farewells, assistant identity, and capability overview.",
+  "icon": "message-circle",
+  "is_conversational": true,
+  "intents": [
+    {
+      "intent": "greeting",
+      "subtopic": "Greeting",
+      "keywords": ["hi", "hello", "hey", "greetings", "morning", "afternoon", "evening", "namaste"],
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "hi campusquery",
+        "hello campusquery"
+      ],
+      "response": "Hello! Welcome to Aurelia Institute of Technology. I'm CampusQuery, your virtual college assistant. How can I help you today?",
+      "suggestions": [
+        "What is the admission process?",
+        "What departments are available?",
+        "What are the fees?"
+      ]
+    },
+    {
+      "intent": "gratitude",
+      "subtopic": "Gratitude",
+      "keywords": ["thank", "thanks", "thankyou", "helpful", "appreciate", "great", "awesome"],
+      "patterns": [
+        "thank you",
+        "thanks",
+        "that was helpful",
+        "thanks a lot",
+        "thank you very much",
+        "appreciate your help"
+      ],
+      "response": "You're welcome! Feel free to ask if you need anything else.",
+      "suggestions": [
+        "What departments are available?",
+        "Does the college provide hostel facilities?",
+        "How can I contact student support?"
+      ]
+    },
+    {
+      "intent": "farewell",
+      "subtopic": "Farewell",
+      "keywords": ["bye", "goodbye", "see", "later", "cya", "exit", "quit"],
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "see you later",
+        "bye bye",
+        "have a nice day"
+      ],
+      "response": "Goodbye! Thank you for interacting with CampusQuery. Have a great day!",
+      "suggestions": [
+        "Tell me about Aurelia Institute of Technology.",
+        "What is the admission process?"
+      ]
+    },
+    {
+      "intent": "identity",
+      "subtopic": "Identity",
+      "keywords": ["who", "name", "chatbot", "bot", "campusquery", "assistant", "you"],
+      "patterns": [
+        "who are you",
+        "what is your name",
+        "are you a chatbot",
+        "what are you",
+        "are you an ai"
+      ],
+      "response": "I'm CampusQuery, the virtual student-support assistant of Aurelia Institute of Technology. I operate using a local Python rule-based intent-matching engine and a structured JSON knowledge base.",
+      "suggestions": [
+        "What can you do?",
+        "Tell me about Aurelia Institute of Technology.",
+        "What is the admission process?"
+      ]
+    },
+    {
+      "intent": "capabilities",
+      "subtopic": "Capabilities",
+      "keywords": ["can", "do", "help", "capabilities", "features", "support"],
+      "patterns": [
+        "what can you do",
+        "how can you help me",
+        "what can you help me with",
+        "what are your features"
+      ],
+      "response": "I can help you with admissions, departments, courses, fees, scholarships, examinations, library services, hostel facilities, placements and campus information.",
+      "suggestions": [
+        "How can I apply for admission?",
+        "What departments are available?",
+        "Does the college have a placement cell?"
+      ]
+    }
+  ]
+}

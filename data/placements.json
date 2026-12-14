@@ -1,0 +1,94 @@
+{
+  "category": "placements",
+  "category_name": "Placements and Career Development",
+  "description": "Career & Placement Cell, aptitude and soft-skills training, recruiters, internships, and placement reports.",
+  "icon": "briefcase",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "placement_cell",
+      "subtopic": "Placement Cell",
+      "keywords": ["placement", "placements", "cell", "career", "office", "tpo", "jobs", "recruitment"],
+      "patterns": [
+        "does the college have a placement cell",
+        "where is the placement office",
+        "tell me about career and placement cell",
+        "placement support at aurelia"
+      ],
+      "response": "Yes, the Career & Placement Cell coordinates campus recruitment drives, career counselling, industry interactions, and employer outreach from the Administrative & Career Block.",
+      "suggestions": [
+        "Does the college provide placement training?",
+        "Does the college provide internship opportunities?",
+        "What is the placement percentage?"
+      ]
+    },
+    {
+      "intent": "placement_training",
+      "subtopic": "Placement Training",
+      "keywords": ["training", "aptitude", "coding", "interview", "mock", "soft", "skills", "placement", "preparation"],
+      "patterns": [
+        "does the college provide placement training",
+        "are aptitude classes conducted",
+        "interview preparation and soft skills",
+        "how does the college train students for placements"
+      ],
+      "response": "Structured placement preparation includes quantitative aptitude, logical reasoning, technical coding workshops, resume clinics, group discussions, and mock interviews integrated across pre-final and final semesters.",
+      "suggestions": [
+        "Does the college have a placement cell?",
+        "Does the college provide internship opportunities?",
+        "Can students participate in hackathons?"
+      ]
+    },
+    {
+      "intent": "recruiting_companies",
+      "subtopic": "Recruiting Companies",
+      "keywords": ["companies", "recruiters", "recruit", "visit", "campus", "firms", "employers"],
+      "patterns": [
+        "which companies visit the campus",
+        "what companies recruit students",
+        "top recruiters at aurelia",
+        "campus hiring companies"
+      ],
+      "response": "Specific company names are not included in this sample model. Verified lists of participating recruiters are published in the official annual Placement Report.",
+      "suggestions": [
+        "What is the placement percentage?",
+        "Does the college provide placement training?",
+        "Does the college provide internship opportunities?"
+      ]
+    },
+    {
+      "intent": "internships",
+      "subtopic": "Internships",
+      "keywords": ["internship", "internships", "training", "industrial", "summer", "experience", "stipend"],
+      "patterns": [
+        "does the college provide internship opportunities",
+        "how can i find internships",
+        "industrial training and internships",
+        "internship support for students"
+      ],
+      "response": "The Career & Placement Cell and departmental faculty coordinators assist students in identifying summer and final-semester internship opportunities and issuing institutional No-Objection / Bonafide letters where required.",
+      "suggestions": [
+        "How can I request a bonafide certificate?",
+        "Does the college provide placement training?",
+        "Can students participate in hackathons?"
+      ]
+    },
+    {
+      "intent": "placement_statistics",
+      "subtopic": "Placement Statistics",
+      "keywords": ["package", "salary", "highest", "average", "percentage", "statistics", "stats", "record"],
+      "patterns": [
+        "what is the highest salary package",
+        "what is the placement percentage",
+        "placement statistics and packages",
+        "average salary offered"
+      ],
+      "response": "Because this is a sample model, salary figures and placement percentages are not included. Official verified placement metrics appear in the institutional Placement Report.",
+      "suggestions": [
+        "Does the college have a placement cell?",
+        "Does the college provide placement training?",
+        "Which companies visit the campus?"
+      ]
+    }
+  ]
+}

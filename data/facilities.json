@@ -1,0 +1,94 @@
+{
+  "category": "facilities",
+  "category_name": "Campus Facilities",
+  "description": "Laboratories, campus Wi-Fi, cafeteria, indoor and outdoor sports, and medical support.",
+  "icon": "building-2",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "laboratories",
+      "subtopic": "Laboratories",
+      "keywords": ["lab", "labs", "laboratory", "laboratories", "computer", "equipment", "workshops", "practical"],
+      "patterns": [
+        "does the college have computer laboratories",
+        "what laboratory facilities are available",
+        "tell me about campus labs",
+        "engineering workshops and labs"
+      ],
+      "response": "Each engineering department is supported by dedicated laboratories—including high-speed computing centres, electronics & embedded labs, mechanical CAD/CAM workshops, and civil material testing labs.",
+      "suggestions": [
+        "Is Wi-Fi available on campus?",
+        "Tell me about the CSE department.",
+        "Does the college have a library?"
+      ]
+    },
+    {
+      "intent": "campus_wifi",
+      "subtopic": "Wi-Fi",
+      "keywords": ["wifi", "wi-fi", "internet", "network", "broadband", "wireless", "connectivity"],
+      "patterns": [
+        "is wi fi available on campus",
+        "can students access campus internet",
+        "campus wifi facility",
+        "how do i connect to college wifi"
+      ],
+      "response": "Yes, the campus provides secured Wi-Fi coverage across academic blocks, the Central Library, and hostel zones. Students log in using their institutional portal credentials in accordance with campus IT usage policies.",
+      "suggestions": [
+        "Does the library provide digital resources?",
+        "Does the college have computer laboratories?",
+        "How can I contact student support?"
+      ]
+    },
+    {
+      "intent": "cafeteria",
+      "subtopic": "Cafeteria",
+      "keywords": ["cafeteria", "canteen", "food", "dining", "lunch", "snacks", "mess", "eat"],
+      "patterns": [
+        "is there a cafeteria",
+        "where can students have food",
+        "campus canteen facilities",
+        "food court on campus"
+      ],
+      "response": "The campus includes a spacious, hygienic student cafeteria serving breakfast, lunch, beverages, and snacks during college working hours, alongside dedicated dining halls for hostel residents.",
+      "suggestions": [
+        "Does the college provide hostel facilities?",
+        "What are the college working hours?",
+        "What sports facilities are available?"
+      ]
+    },
+    {
+      "intent": "sports_facilities",
+      "subtopic": "Sports",
+      "keywords": ["sports", "games", "ground", "gym", "cricket", "football", "basketball", "indoor", "outdoor"],
+      "patterns": [
+        "what sports facilities are available",
+        "does the college have indoor and outdoor sports",
+        "playground and gym facilities",
+        "campus athletics and games"
+      ],
+      "response": "Sports infrastructure includes outdoor courts and grounds for athletics, cricket, football, basketball, and volleyball, as well as indoor facilities for table tennis, chess, badminton, and a student fitness centre.",
+      "suggestions": [
+        "Are cultural events conducted?",
+        "Are there student clubs?",
+        "Is medical assistance available?"
+      ]
+    },
+    {
+      "intent": "medical_support",
+      "subtopic": "Medical Support",
+      "keywords": ["medical", "health", "clinic", "doctor", "first", "aid", "ambulance", "sick", "infirmary"],
+      "patterns": [
+        "is medical assistance available",
+        "is there a medical facility on campus",
+        "campus health clinic and first aid",
+        "what happens in a medical emergency"
+      ],
+      "response": "Yes, the campus maintains an on-campus Health Centre staffed with first-aid support and routine medical care during campus hours, with tie-ups to nearby partner hospitals for emergency referrals.",
+      "suggestions": [
+        "Is student counselling available?",
+        "Does the college provide hostel facilities?",
+        "How can I contact student support?"
+      ]
+    }
+  ]
+}

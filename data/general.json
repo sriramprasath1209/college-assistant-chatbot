@@ -1,0 +1,99 @@
+{
+  "category": "general",
+  "category_name": "General College Information",
+  "description": "Overview, campus location, founding background, vision, and mission of Aurelia Institute of Technology.",
+  "icon": "landmark",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "college_overview",
+      "subtopic": "College Introduction",
+      "keywords": ["aurelia", "college", "institute", "technology", "overview", "institution", "introduction"],
+      "patterns": [
+        "tell me about aurelia institute of technology",
+        "what is aurelia institute of technology",
+        "give me an overview of your college",
+        "about the college",
+        "tell me about your institution",
+        "introduce aurelia college"
+      ],
+      "response": "Aurelia Institute of Technology is a sample engineering and technology institution model created for CampusQuery. Guided by the motto 'Knowledge · Innovation · Excellence', it covers undergraduate and postgraduate programmes, student services, and campus facilities.",
+      "suggestions": [
+        "Where is your college located?",
+        "What departments are available?",
+        "What is the college vision?"
+      ]
+    },
+    {
+      "intent": "college_location",
+      "subtopic": "Location",
+      "keywords": ["location", "located", "where", "address", "campus", "reach", "chennai", "directions", "place"],
+      "patterns": [
+        "where is your college located",
+        "what is the college address",
+        "how can i reach the campus",
+        "where is aurelia institute of technology",
+        "campus location and directions",
+        "college address please"
+      ],
+      "response": "Aurelia Institute of Technology is located at Aurelia Knowledge Park, Chennai, Tamil Nadu, India (sample model campus address).",
+      "suggestions": [
+        "Does the college provide bus facilities?",
+        "When is the administrative office open?",
+        "How can I contact the college?"
+      ]
+    },
+    {
+      "intent": "college_establishment",
+      "subtopic": "Establishment",
+      "keywords": ["established", "founded", "history", "when", "started", "year", "origin", "background"],
+      "patterns": [
+        "when was the college established",
+        "tell me about the college history",
+        "when was aurelia institute founded",
+        "how old is the college",
+        "what is the background of the institution"
+      ],
+      "response": "Aurelia Institute of Technology is a sample institutional model focused on engineering, computing, and applied sciences, so no official founding year is claimed.",
+      "suggestions": [
+        "What is the college vision?",
+        "What is the college mission?",
+        "Tell me about Aurelia Institute of Technology."
+      ]
+    },
+    {
+      "intent": "college_vision",
+      "subtopic": "Vision",
+      "keywords": ["vision", "goal", "future", "aspiration", "aim"],
+      "patterns": [
+        "what is the college vision",
+        "what is your institution's vision",
+        "tell me the vision statement",
+        "what is aurelia vision"
+      ],
+      "response": "Vision: To evolve as a learner-centric centre of technical education and applied innovation, nurturing ethical, adaptable, and globally competent graduates in alignment with our motto 'Knowledge · Innovation · Excellence'.",
+      "suggestions": [
+        "What is the college mission?",
+        "What departments are available?",
+        "Does the college have a placement cell?"
+      ]
+    },
+    {
+      "intent": "college_mission",
+      "subtopic": "Mission",
+      "keywords": ["mission", "objectives", "purpose", "values", "motto"],
+      "patterns": [
+        "what is the college mission",
+        "what are the main objectives of your college",
+        "tell me the mission statement",
+        "what are the goals of aurelia institute"
+      ],
+      "response": "Mission: To deliver structured engineering education through modern laboratories, project-based learning, industry-aligned skill development, and inclusive student support services.",
+      "suggestions": [
+        "What is the college vision?",
+        "How can I apply for admission?",
+        "What laboratory facilities are available?"
+      ]
+    }
+  ]
+}

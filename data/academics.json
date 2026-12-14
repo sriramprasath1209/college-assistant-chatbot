@@ -1,0 +1,96 @@
+{
+  "category": "academics",
+  "category_name": "Academic Information",
+  "description": "Academic calendar, working hours, attendance rules, semester structure, and faculty directory.",
+  "icon": "book-open",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "academic_calendar",
+      "subtopic": "Academic Calendar",
+      "keywords": ["calendar", "semester", "begin", "start", "schedule", "holidays", "academic", "dates"],
+      "patterns": [
+        "where can i find the academic calendar",
+        "when does the semester begin",
+        "academic schedule and holidays",
+        "when do classes start"
+      ],
+      "response": "The academic calendar—listing semester start dates, assessment windows, and institutional holidays—is published on the Student Academic Portal and departmental notice boards prior to each term.",
+      "suggestions": [
+        "What are the college working hours?",
+        "How many semesters are there in B.Tech?",
+        "When will semester examinations begin?"
+      ]
+    },
+    {
+      "intent": "working_hours",
+      "subtopic": "Working Hours",
+      "keywords": ["working", "hours", "timing", "timings", "open", "close", "college", "class", "schedule"],
+      "patterns": [
+        "what are the college working hours",
+        "when does the college open",
+        "what are the class timings",
+        "college hours",
+        "campus opening and closing time"
+      ],
+      "response": "Campus Working Hours (sample model): Classes and academic departments operate from 9:00 AM to 4:00 PM, Monday to Friday. Special workshops or examinations may follow separate notified schedules.",
+      "suggestions": [
+        "What are the library working hours?",
+        "When is the administrative office open?",
+        "What is the attendance requirement?"
+      ]
+    },
+    {
+      "intent": "attendance_policy",
+      "subtopic": "Attendance",
+      "keywords": ["attendance", "present", "absent", "percentage", "condonation", "minimum", "shortage", "leaves"],
+      "patterns": [
+        "what is the attendance requirement",
+        "how much attendance is necessary",
+        "minimum attendance percentage",
+        "attendance rules and condonation",
+        "attendance policy"
+      ],
+      "response": "Students are expected to maintain regular attendance (typically 75% or above per semester) to appear for end-semester examinations. Medical or condonation rules, where applicable, follow official Academic Council regulations.",
+      "suggestions": [
+        "How can I download my hall ticket?",
+        "When will semester examinations begin?",
+        "How can I contact student support?"
+      ]
+    },
+    {
+      "intent": "semester_details",
+      "subtopic": "Semester Details",
+      "keywords": ["semester", "semesters", "structure", "credits", "syllabus", "curriculum", "btech"],
+      "patterns": [
+        "how many semesters are there in b tech",
+        "what is the semester structure",
+        "explain the semester system",
+        "how are semesters organized"
+      ],
+      "response": "The 4-year B.Tech programme comprises 8 semesters (Odd and Even semesters each academic year), following a credit-based structure combining core theory, laboratory courses, electives, and a final-year capstone project.",
+      "suggestions": [
+        "What is the duration of B.Tech?",
+        "How are internal marks calculated?",
+        "What departments are available?"
+      ]
+    },
+    {
+      "intent": "faculty_contact",
+      "subtopic": "Faculty",
+      "keywords": ["faculty", "professors", "teachers", "hod", "staff", "mentors", "contact", "directory"],
+      "patterns": [
+        "how can i contact faculty members",
+        "where can i find faculty details",
+        "faculty directory",
+        "how to meet my department mentor or hod"
+      ],
+      "response": "Faculty profiles, office hours, and departmental advisory contacts are listed in the Department Directory on the Student Portal. Students can also meet their designated faculty advisor during scheduled mentoring hours on working days.",
+      "suggestions": [
+        "What are the college working hours?",
+        "What departments are available?",
+        "How can I contact the principal?"
+      ]
+    }
+  ]
+}

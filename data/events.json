@@ -1,0 +1,94 @@
+{
+  "category": "events",
+  "category_name": "Student Activities and Events",
+  "description": "Technical symposiums, cultural fests, student clubs, hackathons, and campus event calendar.",
+  "icon": "calendar-star",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "technical_events",
+      "subtopic": "Technical Events",
+      "keywords": ["technical", "events", "symposium", "coding", "competitions", "workshops", "tech", "fest"],
+      "patterns": [
+        "does the college conduct technical events",
+        "are coding competitions organized",
+        "technical symposiums and workshops",
+        "tech fests at aurelia"
+      ],
+      "response": "Yes! Academic departments host annual technical symposiums, coding contests, paper presentations, robotics challenges, and guest lectures throughout the academic year.",
+      "suggestions": [
+        "Can students participate in hackathons?",
+        "Are there student clubs?",
+        "Where can I find upcoming events?"
+      ]
+    },
+    {
+      "intent": "cultural_events",
+      "subtopic": "Cultural Events",
+      "keywords": ["cultural", "fest", "annual", "function", "music", "dance", "arts", "celebration"],
+      "patterns": [
+        "are cultural events conducted",
+        "does the college celebrate annual functions",
+        "cultural fests and celebrations",
+        "college day and cultural activities"
+      ],
+      "response": "Yes, the campus calendar features an Annual Cultural Fest, College Day celebrations, literary and fine-arts showcases, and festive student gatherings organized by the Student Cultural Committee.",
+      "suggestions": [
+        "Are there student clubs?",
+        "What sports facilities are available?",
+        "Where can I find upcoming events?"
+      ]
+    },
+    {
+      "intent": "student_clubs",
+      "subtopic": "Student Clubs",
+      "keywords": ["club", "clubs", "societies", "chapters", "join", "association", "community"],
+      "patterns": [
+        "are there student clubs",
+        "can i join technical clubs",
+        "list of campus clubs and societies",
+        "how do i join a student club"
+      ],
+      "response": "Campus life includes student-led technical clubs (coding, AI & data, robotics, cybersecurity) as well as cultural, photography, debate, and community service clubs. Orientation registrations open at the start of each academic year.",
+      "suggestions": [
+        "Can students participate in hackathons?",
+        "Does the college conduct technical events?",
+        "Are cultural events conducted?"
+      ]
+    },
+    {
+      "intent": "hackathons",
+      "subtopic": "Hackathons",
+      "keywords": ["hackathon", "hackathons", "buildathon", "ideathon", "innovation", "sprint", "team"],
+      "patterns": [
+        "can students participate in hackathons",
+        "are hackathons conducted on campus",
+        "campus hackathon and ideathon",
+        "coding hackathon details"
+      ],
+      "response": "Yes, the Innovation & Coding Clubs coordinate campus hackathons and ideathons, and encourage student teams to participate in regional and national engineering hackathons with faculty mentorship.",
+      "suggestions": [
+        "Are there student clubs?",
+        "Does the college conduct technical events?",
+        "Does the college have computer laboratories?"
+      ]
+    },
+    {
+      "intent": "event_calendar",
+      "subtopic": "Event Calendar",
+      "keywords": ["upcoming", "events", "calendar", "happening", "schedule", "notices", "activities"],
+      "patterns": [
+        "where can i find upcoming events",
+        "what events are happening this semester",
+        "campus event schedule",
+        "upcoming college activities"
+      ],
+      "response": "Upcoming workshops, fests, and club events are announced on the Student Portal Events Feed, official campus notice boards, and departmental student circulars.",
+      "suggestions": [
+        "Where can I find the academic calendar?",
+        "Does the college conduct technical events?",
+        "Are cultural events conducted?"
+      ]
+    }
+  ]
+}

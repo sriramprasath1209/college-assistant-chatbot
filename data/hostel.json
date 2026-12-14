@@ -1,0 +1,95 @@
+{
+  "category": "hostel",
+  "category_name": "Hostel and Accommodation",
+  "description": "On-campus residence availability, room types, hostel fee guidance, rules, and application steps.",
+  "icon": "home",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "hostel_availability",
+      "subtopic": "Hostel Availability",
+      "keywords": ["hostel", "accommodation", "residence", "stay", "boarding", "dorm", "facility"],
+      "patterns": [
+        "does the college provide hostel facilities",
+        "is accommodation available",
+        "hostel facilities on campus",
+        "are there separate hostels for boys and girls",
+        "tell me about hostel"
+      ],
+      "response": "Yes, separate residential hostel blocks are available for male and female students with dining, study spaces, security, and warden supervision.",
+      "suggestions": [
+        "What types of hostel rooms are available?",
+        "What is the hostel fee?",
+        "How can I apply for a hostel room?"
+      ]
+    },
+    {
+      "intent": "hostel_room_types",
+      "subtopic": "Room Types",
+      "keywords": ["room", "rooms", "types", "shared", "single", "double", "triple", "ac", "non-ac"],
+      "patterns": [
+        "what types of hostel rooms are available",
+        "are shared rooms available",
+        "single or shared hostel rooms",
+        "hostel room options"
+      ],
+      "response": "Hostel accommodation options typically include shared multi-occupancy rooms (double or triple sharing) and limited single-occupancy rooms where available, furnished with study desks, storage, and basic utilities.",
+      "suggestions": [
+        "What are the hostel rules?",
+        "What is the hostel fee?",
+        "How can I apply for a hostel room?"
+      ]
+    },
+    {
+      "intent": "hostel_fees",
+      "subtopic": "Hostel Fees",
+      "keywords": ["hostel", "fee", "fees", "charges", "mess", "cost", "rent", "accommodation"],
+      "patterns": [
+        "what is the hostel fee",
+        "how much does accommodation cost",
+        "hostel and mess charges",
+        "boarding fee structure"
+      ],
+      "response": "Hostel and mess charges vary by room category and academic year. Because this is a sample model, exact charges are not listed—please check the official Hostel & Accommodation Fee Schedule issued during admission.",
+      "suggestions": [
+        "How can I apply for a hostel room?",
+        "How can I pay my college fees?",
+        "What types of hostel rooms are available?"
+      ]
+    },
+    {
+      "intent": "hostel_rules",
+      "subtopic": "Hostel Rules",
+      "keywords": ["hostel", "rules", "timings", "curfew", "gate", "visitors", "discipline", "regulations"],
+      "patterns": [
+        "what are the hostel rules",
+        "what are the hostel timings",
+        "hostel curfew and regulations",
+        "hostel code of conduct"
+      ],
+      "response": "Hostel residents follow institutional residential guidelines covering entry/exit timings, visitor permissions, quiet study hours, mess schedules, and campus safety standards. The full Hostel Rulebook is shared during room allotment.",
+      "suggestions": [
+        "How can I apply for a hostel room?",
+        "Is medical assistance available?",
+        "Is there a cafeteria?"
+      ]
+    },
+    {
+      "intent": "hostel_application",
+      "subtopic": "Hostel Application",
+      "keywords": ["apply", "hostel", "register", "allotment", "book", "room", "accommodation"],
+      "patterns": [
+        "how can i apply for a hostel room",
+        "where can i register for accommodation",
+        "hostel admission procedure",
+        "how to book a hostel seat"
+      ],
+      "response": "Admitted students can apply for hostel accommodation through the Hostel Allotment section of the Student Portal or by submitting the Hostel Application Form at the Warden's Office during admission verification.",
+      "suggestions": [
+        "What documents are required for admission?",
+        "What is the hostel fee?",
+        "What are the hostel rules?"
+      ]
+    }
+  ]
+}

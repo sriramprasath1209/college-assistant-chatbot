@@ -1,0 +1,94 @@
+{
+  "category": "contacts",
+  "category_name": "Contact and General Assistance",
+  "description": "Official contact channels, administrative office timings, principal's office, and assistant guidance.",
+  "icon": "phone",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "college_contact",
+      "subtopic": "College Contact",
+      "keywords": ["contact", "phone", "number", "call", "reach", "official", "address", "details"],
+      "patterns": [
+        "how can i contact the college",
+        "what is the official contact information",
+        "college phone number and contact",
+        "how to reach college administration"
+      ],
+      "response": "Because this is a sample model, real-world phone numbers and mailing addresses are not included. In a live college deployment, verified telephone numbers and helpdesk extensions appear on the official Contact Us page.",
+      "suggestions": [
+        "What is the college email address?",
+        "When is the administrative office open?",
+        "Where is your college located?"
+      ]
+    },
+    {
+      "intent": "college_email",
+      "subtopic": "Email",
+      "keywords": ["email", "mail", "e-mail", "administration", "write", "message", "address"],
+      "patterns": [
+        "what is the college email address",
+        "how can i contact the administration through email",
+        "official email id of the college",
+        "email for admissions or support"
+      ],
+      "response": "No live email address is included in this sample model. Official institutional email channels would be published on the college's verified directory.",
+      "suggestions": [
+        "How can I contact the college?",
+        "When is the administrative office open?",
+        "How can I contact student support?"
+      ]
+    },
+    {
+      "intent": "principal_office",
+      "subtopic": "Principal",
+      "keywords": ["principal", "head", "dean", "office", "appointment", "meet"],
+      "patterns": [
+        "how can i contact the principal",
+        "where is the principal's office",
+        "appointment with the principal",
+        "reach the principal office"
+      ],
+      "response": "The Principal's Office is located in the Main Administrative Block. Students, parents, or visitors can schedule an appointment through the Administrative Reception Desk during office hours.",
+      "suggestions": [
+        "When is the administrative office open?",
+        "How can I contact faculty members?",
+        "How can I report a complaint?"
+      ]
+    },
+    {
+      "intent": "office_hours",
+      "subtopic": "Office Hours",
+      "keywords": ["office", "administrative", "admin", "hours", "timings", "open", "working"],
+      "patterns": [
+        "when is the administrative office open",
+        "what are the office timings",
+        "college admin office hours",
+        "when can i visit the office"
+      ],
+      "response": "Administrative Office Hours (sample model): Monday to Friday, 9:00 AM to 4:00 PM, excluding notified public and institutional holidays.",
+      "suggestions": [
+        "What are the college working hours?",
+        "What are the library working hours?",
+        "How can I contact student support?"
+      ]
+    },
+    {
+      "intent": "general_help",
+      "subtopic": "General Help",
+      "keywords": ["guide", "overview", "topics", "categories", "assist", "information", "navigate"],
+      "patterns": [
+        "can you guide me through the college information",
+        "what topics can you answer",
+        "how do i use this assistant",
+        "show me what information is available"
+      ],
+      "response": "I can guide you across 15 campus information categories: General Info, Admissions, Departments & Courses, Fees, Scholarships, Academics, Examinations, Library, Hostel, Transport, Campus Facilities, Placements, Student Events, Student Support, and Contacts. Visit the Help tab or type your question below!",
+      "suggestions": [
+        "What is the admission process?",
+        "What departments are available?",
+        "What are the college working hours?"
+      ]
+    }
+  ]
+}

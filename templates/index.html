@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ app_name }} · {{ institution_name }}</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/aurelia-logo.svg') }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Main Light Workspace -->
+    <div class="workspace">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="assistant-status">
+            <img src="{{ url_for('static', filename='images/aurelia-logo.svg') }}" alt="CampusQuery Logo" class="topbar-logo" />
+            <h1 class="topbar-title">{{ app_name }}</h1>
+          </div>
+        </div>
+
+        <nav class="topbar-nav" aria-label="Workspace views">
+          <button class="nav-tab active" data-view="home" type="button">Home</button>
+          <button class="nav-tab" data-view="chat" type="button">Chat</button>
+          <button class="nav-tab" data-view="about" type="button">About</button>
+          <button class="nav-tab" data-view="help" type="button">Help</button>
+          <button id="askNowBtn" class="ask-now-btn" type="button">
+            <span>Ask Now</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </nav>
+      </header>
+
+      <!-- VIEW 1: WELCOME / HOME SCREEN -->
+      <main id="homeView" class="view-panel home-panel active">
+        <div class="welcome-hero">
+          <div class="hero-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </div>
+          <h2 class="welcome-title">{{ app_name }}</h2>
+          <p class="welcome-tagline">{{ tagline }} · {{ institution_name }}</p>
+          <p class="welcome-desc">
+            Get instant answers about admissions, departments, fees, exams, hostel, and campus services.
+          </p>
+          <div class="hero-cta-group">
+            <button id="startChatBtn" class="btn-primary" type="button">
+              <span>Start Chatting</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+            <button id="learnMoreBtn" class="btn-secondary" type="button">Learn More</button>
+          </div>
+
+          <div class="quick-topic-pills" aria-label="Suggested questions">
+            <button class="topic-pill" data-query="What is the admission process?" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+              <span>Admission Process</span>
+            </button>
+            <button class="topic-pill" data-query="What departments are available?" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              <span>Available Departments</span>
+            </button>
+            <button class="topic-pill" data-query="What are the fees?" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+              <span>Fee Structure</span>
+            </button>
+            <button class="topic-pill" data-query="When will semester examinations begin?" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              <span>Examination Details</span>
+            </button>
+            <button class="topic-pill" data-query="Does the college provide hostel facilities?" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10l9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+              <span>Hostel Facilities</span>
+            </button>
+            <button class="topic-pill" data-query="Does the college have a placement cell?" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+              <span>Placement Information</span>
+            </button>
+          </div>
+        </div>
+      </main>
+
+      <!-- VIEW 2: CHAT WORKSPACE -->
+      <section id="chatView" class="view-panel chat-panel" aria-label="Chat with CampusQuery">
+        <p class="chat-subtitle-note">Ask me anything about admissions, courses, fees, exams, and campus updates</p>
+        <div id="chatMessages" class="chat-messages" role="log" aria-live="polite">
+          <!-- Messages rendered dynamically by script.js -->
+        </div>
+
+        <div id="errorBanner" class="error-banner" role="alert" hidden></div>
+
+        <div class="chat-composer-area">
+          <div class="common-questions-bar">
+            <span class="common-label">Common Questions:</span>
+            <div id="commonChips" class="common-chips">
+              <!-- Populated from /api/suggestions -->
+            </div>
+          </div>
+
+          <form id="chatForm" class="chat-form" novalidate>
+            <input
+              id="messageInput"
+              type="text"
+              class="chat-input"
+              placeholder="Ask your question about Aurelia Institute of Technology..."
+              maxlength="500"
+              autocomplete="off"
+              aria-label="Ask your question"
+            />
+            <button id="sendBtn" class="send-btn" type="submit" aria-label="Send message">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- VIEW 3: ABOUT -->
+      <section id="aboutView" class="view-panel info-panel" aria-label="About CampusQuery">
+        <div class="info-container">
+          <div class="info-hero-card">
+            <span class="info-kicker">CodSoft AI Internship · Project 2</span>
+            <h2>About {{ app_name }} &amp; {{ institution_name }}</h2>
+            <p>
+              <strong>{{ app_name }}</strong> ("{{ tagline }}") is a standalone, rule-based student-support chatbot
+              built for <strong>{{ institution_name }}</strong> ({{ location }}), a sample institutional model.
+            </p>
+          </div>
+
+          <div class="info-grid">
+            <article class="info-card">
+              <h3>Rule-Based AI Methodology</h3>
+              <p>
+                Unlike generative LLM wrappers, CampusQuery operates <strong>100% locally in Python</strong> without
+                paid external AI APIs. Every query undergoes Unicode normalization, contraction expansion, canonical
+                tokenization, exact pattern comparison, weighted keyword specificity scoring, and threshold-based
+                intent classification.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>Structured Knowledge Base</h3>
+              <p>
+                Institutional guidance is organized into external JSON modules across 15 domain categories plus
+                conversational rules, with live health metrics loaded automatically by Flask:
+              </p>
+              <div id="healthStatsBox" class="stats-row">
+                <div class="stat-pill"><strong id="statCats">15</strong><span>Categories</span></div>
+                <div class="stat-pill"><strong id="statIntents">86</strong><span>Intents</span></div>
+                <div class="stat-pill"><strong id="statPatterns">381</strong><span>Patterns</span></div>
+              </div>
+            </article>
+            <article class="info-card">
+              <h3>Sample Model Notice</h3>
+              <p>{{ disclaimer }}</p>
+            </article>
+            <article class="info-card">
+              <h3>Institutional Motto &amp; Stack</h3>
+              <p><strong>Motto:</strong> {{ motto }}</p>
+              <p><strong>Technology Stack:</strong> Python, Flask, HTML5, CSS3, Vanilla JavaScript, JSON Knowledge Base, and Pytest.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: HELP & DIRECTORY -->
+      <section id="helpView" class="view-panel info-panel" aria-label="Help and Category Directory">
+        <div class="info-container">
+          <div class="info-hero-card">
+            <span class="info-kicker">User Guide</span>
+            <h2>How to Use {{ app_name }}</h2>
+            <p>
+              Ask questions naturally in plain English, click any category below to send a sample question, or test
+              contextual follow-ups like asking <em>"What departments are available?"</em> followed by
+              <em>"Tell me about IT."</em>
+            </p>
+          </div>
+
+          <div id="helpDirectoryGrid" class="directory-grid">
+            <!-- Populated from /api/categories -->
+          </div>
+        </div>
+      </section>
+
+      <footer class="workspace-footer">
+        <span>© 2026 {{ institution_name }} · {{ app_name }} (Sample Model)</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

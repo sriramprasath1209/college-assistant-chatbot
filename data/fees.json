@@ -1,0 +1,115 @@
+{
+  "category": "fees",
+  "category_name": "Fees and Payments",
+  "description": "Tuition and admission fee guidance, payment methods, installment options, receipts, and refund rules.",
+  "icon": "credit-card",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "tuition_fees",
+      "subtopic": "Tuition Fees",
+      "keywords": ["tuition", "fee", "fees", "cost", "structure", "pay", "amount", "charges", "semester"],
+      "patterns": [
+        "what is the tuition fee",
+        "how much does the course cost",
+        "what are the fees",
+        "tell me about the fee structure",
+        "how much do i need to pay",
+        "college fee details"
+      ],
+      "response": "Tuition and programme fees depend on the selected degree, department, and applicable admission category. Exact figures are published in the official institutional fee schedule rather than hardcoded in this sample model.",
+      "suggestions": [
+        "Is there an admission fee?",
+        "How can I pay my college fees?",
+        "Does the college provide scholarships?"
+      ]
+    },
+    {
+      "intent": "admission_fees",
+      "subtopic": "Admission Fees",
+      "keywords": ["admission", "registration", "application", "charges", "fee", "processing", "deposit"],
+      "patterns": [
+        "is there an admission fee",
+        "what are the admission charges",
+        "how much should i pay for admission",
+        "application fee details",
+        "enrolment fee"
+      ],
+      "response": "Admission-related charges, if applicable, are listed in the official fee schedule and admission prospectus for the current academic cycle. Please refer to the official Admissions Portal before making any payment.",
+      "suggestions": [
+        "What is the fee refund policy?",
+        "Can I pay fees in installments?",
+        "How can I pay my college fees?"
+      ]
+    },
+    {
+      "intent": "payment_methods",
+      "subtopic": "Payment Methods",
+      "keywords": ["pay", "payment", "online", "upi", "card", "netbanking", "challan", "method", "mode"],
+      "patterns": [
+        "how can i pay my college fees",
+        "can i pay online",
+        "what payment methods are accepted",
+        "online fee payment portal",
+        "modes of fee payment"
+      ],
+      "response": "Students can pay fees through the Student Finance Portal using online payment methods (such as net banking, cards, or UPI) or via authorized bank challan at the Accounts Office.",
+      "suggestions": [
+        "How can I download my fee receipt?",
+        "Can I pay fees in installments?",
+        "When is the administrative office open?"
+      ]
+    },
+    {
+      "intent": "fee_installments",
+      "subtopic": "Installments",
+      "keywords": ["installment", "installments", "split", "partial", "emi", "parts"],
+      "patterns": [
+        "can i pay fees in installments",
+        "is installment payment available",
+        "can i split my tuition fee",
+        "part payment of college fees"
+      ],
+      "response": "Installment requests are reviewed case-by-case according to institutional finance guidelines. Students seeking semester fee deferment or structured payment schedules should contact the Accounts Office prior to the payment deadline.",
+      "suggestions": [
+        "Does the college provide scholarships?",
+        "How can I pay my college fees?",
+        "How can I contact the college?"
+      ]
+    },
+    {
+      "intent": "fee_receipt",
+      "subtopic": "Fee Receipt",
+      "keywords": ["receipt", "invoice", "acknowledgement", "download", "proof", "transaction"],
+      "patterns": [
+        "how can i download my fee receipt",
+        "where can i get my payment receipt",
+        "fee receipt download",
+        "proof of fee payment"
+      ],
+      "response": "Digital fee receipts are generated automatically in the Student Finance Portal under 'Payment History' after transaction confirmation. If a receipt is missing, contact the Accounts Desk with your transaction reference.",
+      "suggestions": [
+        "How can I pay my college fees?",
+        "What is the fee refund policy?",
+        "How can I contact student support?"
+      ]
+    },
+    {
+      "intent": "refund_policy",
+      "subtopic": "Refund Policy",
+      "keywords": ["refund", "cancel", "cancellation", "withdraw", "withdrawal", "return", "back"],
+      "patterns": [
+        "what is the fee refund policy",
+        "can i get my admission fee refunded",
+        "how does fee cancellation work",
+        "refund rules on withdrawal"
+      ],
+      "response": "Fee refunds on admission cancellation or withdrawal follow the official regulatory and institutional refund policy in effect for that academic year, depending on the date of withdrawal. Please consult the Accounts Office and official admission handbook.",
+      "suggestions": [
+        "Is there an admission fee?",
+        "How can I contact student support?",
+        "How can I report a complaint?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "category": "transport",
+  "category_name": "Transportation Facilities",
+  "description": "College bus availability, route coverage, transport fees, arrival timings, and pass registration.",
+  "icon": "bus",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "bus_facility",
+      "subtopic": "Bus Facility",
+      "keywords": ["bus", "transport", "transportation", "shuttle", "commute", "vehicle"],
+      "patterns": [
+        "does the college provide bus facilities",
+        "is college transportation available",
+        "college bus service",
+        "student transport facility"
+      ],
+      "response": "Yes, Aurelia Institute of Technology operates a dedicated fleet of college buses connecting major residential corridors across Chennai to Aurelia Knowledge Park.",
+      "suggestions": [
+        "What are the available bus routes?",
+        "What time do college buses arrive?",
+        "How can I register for college transport?"
+      ]
+    },
+    {
+      "intent": "bus_routes",
+      "subtopic": "Bus Routes",
+      "keywords": ["routes", "route", "area", "stops", "pickup", "bus", "map", "coverage"],
+      "patterns": [
+        "what are the available bus routes",
+        "does the college bus come to my area",
+        "bus pickup points and routes",
+        "where can i see the route list"
+      ],
+      "response": "College bus routes cover key city hubs and suburban corridors with designated morning and evening boarding points. The verified route map and stop list are published each semester by the Transport Office.",
+      "suggestions": [
+        "What time do college buses arrive?",
+        "What are the transportation charges?",
+        "How can I register for college transport?"
+      ]
+    },
+    {
+      "intent": "bus_fees",
+      "subtopic": "Bus Fees",
+      "keywords": ["bus", "transport", "transportation", "fee", "fees", "charges", "pass", "cost"],
+      "patterns": [
+        "what are the transportation charges",
+        "how much is the bus fee",
+        "college bus pass cost",
+        "transport fee structure"
+      ],
+      "response": "Transportation charges depend on the boarding zone and distance tier. Exact bus pass fees are not included in this sample model—please refer to the official Transport Fee Schedule on the Student Portal or at the Transport Desk.",
+      "suggestions": [
+        "How can I register for college transport?",
+        "What are the available bus routes?",
+        "How can I pay my college fees?"
+      ]
+    },
+    {
+      "intent": "bus_timings",
+      "subtopic": "Bus Timings",
+      "keywords": ["bus", "time", "timings", "arrive", "schedule", "departure", "morning", "evening"],
+      "patterns": [
+        "what time do college buses arrive",
+        "where can i find the bus schedule",
+        "college bus timings",
+        "when do buses leave campus"
+      ],
+      "response": "Morning buses are scheduled to reach campus prior to 9:00 AM class commencement, with return departures scheduled shortly after 4:00 PM on working days. Exact stop timings are issued with the semester bus pass.",
+      "suggestions": [
+        "What are the college working hours?",
+        "What are the available bus routes?",
+        "How can I register for college transport?"
+      ]
+    },
+    {
+      "intent": "transport_registration",
+      "subtopic": "Transport Registration",
+      "keywords": ["register", "book", "pass", "bus", "transport", "enroll", "apply"],
+      "patterns": [
+        "how can i register for college transport",
+        "how do i book a bus facility",
+        "apply for college bus pass",
+        "transport registration process"
+      ],
+      "response": "Students can register for college transport by selecting their preferred route on the Transport Portal or submitting a Bus Pass Request Form at the Transport Office along with their Student ID and fee receipt.",
+      "suggestions": [
+        "What are the transportation charges?",
+        "How can I get my student ID card?",
+        "What are the available bus routes?"
+      ]
+    }
+  ]
+}

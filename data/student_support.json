@@ -1,0 +1,94 @@
+{
+  "category": "student_support",
+  "category_name": "Student Support and Grievances",
+  "description": "Student helpdesk, grievance redressal, counselling services, student ID cards, and bonafide certificates.",
+  "icon": "life-buoy",
+  "is_conversational": false,
+  "intents": [
+    {
+      "intent": "student_helpdesk",
+      "subtopic": "Student Helpdesk",
+      "keywords": ["helpdesk", "support", "assistance", "help", "desk", "service", "student"],
+      "patterns": [
+        "how can i contact student support",
+        "where can i get student assistance",
+        "student helpdesk location",
+        "who helps with student queries"
+      ],
+      "response": "The Student Support Helpdesk operates in the Administrative Block during office hours (9:00 AM to 4:00 PM, Monday to Friday) to assist with portal access, certificates, transport passes, and general campus inquiries.",
+      "suggestions": [
+        "How can I report a complaint?",
+        "How can I request a bonafide certificate?",
+        "How can I get my student ID card?"
+      ]
+    },
+    {
+      "intent": "grievances",
+      "subtopic": "Grievances",
+      "keywords": ["grievance", "grievances", "complaint", "complaints", "report", "issue", "redressal", "feedback"],
+      "patterns": [
+        "how can i report a complaint",
+        "how do i submit a grievance",
+        "student grievance redressal cell",
+        "where to file a formal complaint"
+      ],
+      "response": "Students can submit academic or campus grievances confidentially through the Online Grievance Redressal Portal or in writing to the Grievance Redressal Cell, which reviews and resolves submissions according to institutional policy.",
+      "suggestions": [
+        "Is student counselling available?",
+        "How can I contact student support?",
+        "How can I contact the principal?"
+      ]
+    },
+    {
+      "intent": "counselling",
+      "subtopic": "Counselling",
+      "keywords": ["counselling", "counseling", "counselor", "mental", "wellness", "guidance", "stress", "support"],
+      "patterns": [
+        "is student counselling available",
+        "where can i request counselling support",
+        "campus wellness and counseling",
+        "talk to a student counsellor"
+      ],
+      "response": "Yes, confidential student counselling and faculty mentoring services are available for academic guidance, personal well-being, and career stress support via appointment at the Student Wellness Centre.",
+      "suggestions": [
+        "Is medical assistance available?",
+        "How can I contact faculty members?",
+        "How can I contact student support?"
+      ]
+    },
+    {
+      "intent": "student_id_card",
+      "subtopic": "ID Card",
+      "keywords": ["id", "card", "identity", "lost", "duplicate", "replace", "badge"],
+      "patterns": [
+        "how can i get my student id card",
+        "what should i do if i lose my id card",
+        "duplicate id card process",
+        "student identity card issue"
+      ],
+      "response": "New student ID cards are issued through the Student Affairs Office after enrolment verification. If an ID card is lost or damaged, report it promptly at the Student Helpdesk and submit a duplicate ID card request form.",
+      "suggestions": [
+        "How can I request a bonafide certificate?",
+        "How many books can I borrow?",
+        "How can I contact student support?"
+      ]
+    },
+    {
+      "intent": "certificates_bonafide",
+      "subtopic": "Certificates",
+      "keywords": ["bonafide", "certificate", "certificates", "transcript", "transfer", "tc", "letter", "obtain"],
+      "patterns": [
+        "how can i request a bonafide certificate",
+        "how do i obtain academic certificates",
+        "apply for transfer certificate or transcript",
+        "bonafide application procedure"
+      ],
+      "response": "Students can apply for bonafide certificates, fee-structure letters, or academic transcripts via the Student Portal Certificate Request module or by submitting a signed request at the Academic Office with their Student ID.",
+      "suggestions": [
+        "How can I get my student ID card?",
+        "How can I download my fee receipt?",
+        "When is the administrative office open?"
+      ]
+    }
+  ]
+}
