@@ -8,7 +8,6 @@
     sessionId: null,
     activeChatId: null,
     conversations: [],
-    categories: [],
     isSending: false,
   };
 
@@ -18,7 +17,6 @@
   const viewPanels = {
     home: document.getElementById("homeView"),
     chat: document.getElementById("chatView"),
-    about: document.getElementById("aboutView"),
     help: document.getElementById("helpView"),
   };
 
@@ -27,17 +25,12 @@
   const learnMoreBtn = document.getElementById("learnMoreBtn");
 
   const commonChipsEl = document.getElementById("commonChips");
-  const helpDirectoryGrid = document.getElementById("helpDirectoryGrid");
 
   const chatMessagesEl = document.getElementById("chatMessages");
   const chatForm = document.getElementById("chatForm");
   const messageInput = document.getElementById("messageInput");
   const sendBtn = document.getElementById("sendBtn");
   const errorBanner = document.getElementById("errorBanner");
-
-  const statCats = document.getElementById("statCats");
-  const statIntents = document.getElementById("statIntents");
-  const statPatterns = document.getElementById("statPatterns");
 
   function formatTime(date = new Date()) {
     return date.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
@@ -253,30 +246,6 @@
     if (el) el.remove();
   }
 
-  function renderCategories(categories) {
-    state.categories = categories;
-    helpDirectoryGrid.innerHTML = "";
-
-    categories.forEach((cat) => {
-      // Help directory card
-      const card = document.createElement("article");
-      card.className = "directory-card";
-      card.innerHTML = `
-        <h3>${escapeHtml(cat.category_name)}</h3>
-        <p>${escapeHtml(cat.description)}</p>
-      `;
-      (cat.sample_questions || []).slice(0, 3).forEach((q) => {
-        const sampleBtn = document.createElement("button");
-        sampleBtn.type = "button";
-        sampleBtn.className = "directory-sample-btn";
-        sampleBtn.textContent = q;
-        sampleBtn.addEventListener("click", () => sendQuery(q));
-        card.appendChild(sampleBtn);
-      });
-      helpDirectoryGrid.appendChild(card);
-    });
-  }
-
   function renderSuggestions(data) {
     commonChipsEl.innerHTML = "";
     (data.common_questions || []).forEach((item) => {
@@ -374,30 +343,15 @@
     }
     renderChatMessages();
 
-    // Load categories, suggestions, and health stats from backend APIs
+    // Load suggestions from backend API
     try {
-      const [catRes, sugRes, healthRes] = await Promise.all([
-        fetch("/api/categories"),
-        fetch("/api/suggestions"),
-        fetch("/api/health"),
-      ]);
-
-      if (catRes.ok) {
-        const catData = await catRes.json();
-        renderCategories(catData.categories || []);
-      }
+      const sugRes = await fetch("/api/suggestions");
       if (sugRes.ok) {
         const sugData = await sugRes.json();
         renderSuggestions(sugData);
       }
-      if (healthRes.ok) {
-        const healthData = await healthRes.json();
-        statCats.textContent = String(healthData.categories_count || 15);
-        statIntents.textContent = String(healthData.total_intents || 86);
-        statPatterns.textContent = String(healthData.total_patterns || 381);
-      }
     } catch (_err) {
-      showError("Failed to load campus categories from backend.");
+      showError("Failed to load suggested questions from backend.");
     }
   }
 
@@ -408,7 +362,7 @@
 
   askNowBtn.addEventListener("click", () => switchView("chat"));
   startChatBtn.addEventListener("click", startFreshChat);
-  learnMoreBtn.addEventListener("click", () => switchView("about"));
+  learnMoreBtn.addEventListener("click", () => switchView("help"));
 
   document.querySelectorAll(".topic-pill").forEach((pill) => {
     pill.addEventListener("click", () => sendQuery(pill.dataset.query));

@@ -26,7 +26,6 @@
         <nav class="topbar-nav" aria-label="Workspace views">
           <button class="nav-tab active" data-view="home" type="button">Home</button>
           <button class="nav-tab" data-view="chat" type="button">Chat</button>
-          <button class="nav-tab" data-view="about" type="button">About</button>
           <button class="nav-tab" data-view="help" type="button">Help</button>
           <button id="askNowBtn" class="ask-now-btn" type="button">
             <span>Ask Now</span>
@@ -88,7 +87,13 @@
 
       <!-- VIEW 2: CHAT WORKSPACE -->
       <section id="chatView" class="view-panel chat-panel" aria-label="Chat with CampusQuery">
-        <p class="chat-subtitle-note">Ask me anything about admissions, courses, fees, exams, and campus updates</p>
+        <div class="chat-intro-header">
+          <div class="chat-intro-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h2>Chat with {{ app_name }}</h2>
+          <p class="chat-subtitle-note">Ask me anything about admissions, courses, fees, exams, and campus updates</p>
+        </div>
         <div id="chatMessages" class="chat-messages" role="log" aria-live="polite">
           <!-- Messages rendered dynamically by script.js -->
         </div>
@@ -122,69 +127,59 @@
         </div>
       </section>
 
-      <!-- VIEW 3: ABOUT -->
-      <section id="aboutView" class="view-panel info-panel" aria-label="About CampusQuery">
-        <div class="info-container">
-          <div class="info-hero-card">
-            <span class="info-kicker">CodSoft AI Internship · Project 2</span>
-            <h2>About {{ app_name }} &amp; {{ institution_name }}</h2>
-            <p>
-              <strong>{{ app_name }}</strong> ("{{ tagline }}") is a standalone, rule-based student-support chatbot
-              built for <strong>{{ institution_name }}</strong> ({{ location }}), a sample institutional model.
-            </p>
+      <!-- VIEW 3: HELP -->
+      <section id="helpView" class="view-panel help-panel" aria-label="Help">
+        <div class="help-card">
+          <div class="help-card-header">
+            <h2>Admissions Office</h2>
           </div>
 
-          <div class="info-grid">
-            <article class="info-card">
-              <h3>Rule-Based AI Methodology</h3>
-              <p>
-                Unlike generative LLM wrappers, CampusQuery operates <strong>100% locally in Python</strong> without
-                paid external AI APIs. Every query undergoes Unicode normalization, contraction expansion, canonical
-                tokenization, exact pattern comparison, weighted keyword specificity scoring, and threshold-based
-                intent classification.
-              </p>
-            </article>
-            <article class="info-card">
-              <h3>Structured Knowledge Base</h3>
-              <p>
-                Institutional guidance is organized into external JSON modules across 15 domain categories plus
-                conversational rules, with live health metrics loaded automatically by Flask:
-              </p>
-              <div id="healthStatsBox" class="stats-row">
-                <div class="stat-pill"><strong id="statCats">15</strong><span>Categories</span></div>
-                <div class="stat-pill"><strong id="statIntents">86</strong><span>Intents</span></div>
-                <div class="stat-pill"><strong id="statPatterns">381</strong><span>Patterns</span></div>
-              </div>
-            </article>
-            <article class="info-card">
-              <h3>Sample Model Notice</h3>
-              <p>{{ disclaimer }}</p>
-            </article>
-            <article class="info-card">
-              <h3>Institutional Motto &amp; Stack</h3>
-              <p><strong>Motto:</strong> {{ motto }}</p>
-              <p><strong>Technology Stack:</strong> Python, Flask, HTML5, CSS3, Vanilla JavaScript, JSON Knowledge Base, and Pytest.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- VIEW 4: HELP & DIRECTORY -->
-      <section id="helpView" class="view-panel info-panel" aria-label="Help and Category Directory">
-        <div class="info-container">
-          <div class="info-hero-card">
-            <span class="info-kicker">User Guide</span>
-            <h2>How to Use {{ app_name }}</h2>
-            <p>
-              Ask questions naturally in plain English, click any category below to send a sample question, or test
-              contextual follow-ups like asking <em>"What departments are available?"</em> followed by
-              <em>"Tell me about IT."</em>
-            </p>
+          <div class="help-dept-block">
+            <h3>Admission &amp; Enrolment Department</h3>
           </div>
 
-          <div id="helpDirectoryGrid" class="directory-grid">
-            <!-- Populated from /api/categories -->
+          <div class="help-columns">
+            <div class="help-section">
+              <h4>Services provided</h4>
+              <ul class="help-services-list">
+                <li>Admission eligibility</li>
+                <li>Application procedures</li>
+                <li>Required documents</li>
+                <li>Admission status enquiries</li>
+                <li>Course availability</li>
+              </ul>
+            </div>
+
+            <div class="help-section">
+              <h4>Contact information</h4>
+              <dl class="help-contact-list">
+                <div>
+                  <dt>Department Coordinator</dt>
+                  <dd>Admission Coordinator</dd>
+                </div>
+                <div>
+                  <dt>Phone</dt>
+                  <dd>+91 XXXXX XXXXX</dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd>admissions@example.edu</dd>
+                </div>
+                <div>
+                  <dt>Office Hours</dt>
+                  <dd>Monday–Friday, 9 AM–5 PM</dd>
+                </div>
+                <div>
+                  <dt>Location</dt>
+                  <dd>Administrative Block, Ground Floor</dd>
+                </div>
+              </dl>
+            </div>
           </div>
+
+          <p class="help-placeholder-note">
+            All contact details above are placeholders, not actual college contact information.
+          </p>
         </div>
       </section>
 

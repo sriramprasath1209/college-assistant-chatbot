@@ -41,8 +41,8 @@ Students and admission applicants frequently search across scattered PDFs, notic
 - **Text Normalization & Canonicalization:** Handles uppercase/lowercase differences, extra whitespace, punctuation, contractions (`what's`, `i'm`, `don't`), and domain synonyms/plurals (`admit card` → `hall ticket`, `wi-fi` → `wifi`, `mech` → `mechanical`).
 - **Session-Level Follow-Up Resolution:** Resolves short contextual follow-ups across departments, hostel, transport, library, admissions, scholarships, and examinations.
 - **Responsive Full-Width UI:**
-  - Top navigation bar (`Home`, `Chat`, `About`, `Help`, `Ask Now`) with CampusQuery branding and status.
-  - Light workspace (`#F8FAFC` / `#FFFFFF`) with `#0F172A` navy and `#00C2D6` cyan accents, Home welcome screen, 6 suggested question cards, Chat workspace with Common Questions chips, About view with live `/api/health` counts, and Help directory browsing all 15 categories.
+  - Top navigation bar (`Home`, `Chat`, `Help`, `Ask Now`) with CampusQuery branding.
+  - Light workspace (`#F8FAFC` / `#FFFFFF`) with `#2B7FFF` blue accents, Home welcome screen, Chat workspace with Common Questions chips, and Help directory browsing all 15 categories.
 - **Input Validation & Graceful Fallbacks:** Rejects empty or oversized requests with structured JSON errors and returns a helpful fallback or disambiguation prompt when confidence is low or tied.
 
 ---
@@ -78,8 +78,8 @@ CampusQuery does **not** use generative LLMs, neural networks, or paid external 
 ```text
 +-------------------------------------------------------------------------+
 |                        Frontend (HTML5 / CSS3 / JS)                     |
-|  - Top Nav (Home, Chat, About, Help, Ask Now)                         |
-|  - Workspace (Home Welcome, Chat UI, About View, Help Directory)       |
+|  - Top Nav (Home, Chat, Help, Ask Now)                                |
+|  - Workspace (Home Welcome, Chat UI, Help Directory)                   |
 +------------------------------------+------------------------------------+
                                      | HTTP / JSON (fetch)
                                      v
