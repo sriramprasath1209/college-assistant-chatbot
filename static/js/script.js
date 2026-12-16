@@ -22,7 +22,6 @@
 
   const askNowBtn = document.getElementById("askNowBtn");
   const startChatBtn = document.getElementById("startChatBtn");
-  const learnMoreBtn = document.getElementById("learnMoreBtn");
 
   const commonChipsEl = document.getElementById("commonChips");
 
@@ -362,7 +361,6 @@
 
   askNowBtn.addEventListener("click", () => switchView("chat"));
   startChatBtn.addEventListener("click", startFreshChat);
-  learnMoreBtn.addEventListener("click", () => switchView("help"));
 
   document.querySelectorAll(".topic-pill").forEach((pill) => {
     pill.addEventListener("click", () => sendQuery(pill.dataset.query));
